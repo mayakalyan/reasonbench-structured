@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+wandb/
+.ipynb_checkpoints/
+checkpoints/
+ckpts/
+outputs/

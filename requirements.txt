@@ -1,0 +1,8 @@
+google-tunix==0.1.3
+optax
+flax
+orbax-checkpoint
+tqdm
+humanize
+kagglehub
+wandb==0.22.0

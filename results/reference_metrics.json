@@ -1,0 +1,149 @@
+{
+  "n": 2608,
+  "format_accuracy": 1.0,
+  "reasoning_completeness": 1.0,
+  "exact_accuracy": 0.9789110429447853,
+  "partial_accuracy": 0.9792944785276073,
+  "by_domain": {
+    "analogical_reasoning": {
+      "n": 27,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.8888888888888888,
+      "partial_accuracy": 0.8888888888888888
+    },
+    "basic_science": {
+      "n": 70,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9714285714285714,
+      "partial_accuracy": 0.9714285714285714
+    },
+    "classification": {
+      "n": 125,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.984,
+      "partial_accuracy": 0.984
+    },
+    "coding": {
+      "n": 98,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9693877551020408,
+      "partial_accuracy": 0.9693877551020408
+    },
+    "coding_debugging": {
+      "n": 25,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 1.0,
+      "partial_accuracy": 1.0
+    },
+    "common_sense_reasoning": {
+      "n": 25,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 1.0,
+      "partial_accuracy": 1.0
+    },
+    "creative_ideation": {
+      "n": 17,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.7647058823529411,
+      "partial_accuracy": 0.7647058823529411
+    },
+    "creative_writing": {
+      "n": 85,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9176470588235294,
+      "partial_accuracy": 0.9176470588235294
+    },
+    "data_interpretation": {
+      "n": 22,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.8636363636363636,
+      "partial_accuracy": 0.8636363636363636
+    },
+    "everyday_problem_solving": {
+      "n": 19,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.8947368421052632,
+      "partial_accuracy": 0.8947368421052632
+    },
+    "geography_reasoning": {
+      "n": 124,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9758064516129032,
+      "partial_accuracy": 0.9758064516129032
+    },
+    "history_facts_reasoning": {
+      "n": 114,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9649122807017544,
+      "partial_accuracy": 0.9649122807017544
+    },
+    "logic_puzzles_easy": {
+      "n": 27,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9259259259259259,
+      "partial_accuracy": 0.9259259259259259
+    },
+    "math": {
+      "n": 1304,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9992331288343558,
+      "partial_accuracy": 0.9992331288343558
+    },
+    "multihop_reasoning": {
+      "n": 88,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9545454545454546,
+      "partial_accuracy": 0.9545454545454546
+    },
+    "pattern_recognition": {
+      "n": 101,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9306930693069307,
+      "partial_accuracy": 0.9405940594059405
+    },
+    "planning": {
+      "n": 49,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9387755102040817,
+      "partial_accuracy": 0.9387755102040817
+    },
+    "reasoning": {
+      "n": 88,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9659090909090909,
+      "partial_accuracy": 0.9659090909090909
+    },
+    "safety": {
+      "n": 83,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 1.0,
+      "partial_accuracy": 1.0
+    },
+    "summarization": {
+      "n": 117,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.9829059829059829,
+      "partial_accuracy": 0.9829059829059829
+    }
+  }
+}

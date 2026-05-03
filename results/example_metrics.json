@@ -1,0 +1,23 @@
+{
+  "n": 2,
+  "format_accuracy": 1.0,
+  "reasoning_completeness": 1.0,
+  "exact_accuracy": 0.5,
+  "partial_accuracy": 1.0,
+  "by_domain": {
+    "conceptual_explanation": {
+      "n": 1,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 0.0,
+      "partial_accuracy": 1.0
+    },
+    "math": {
+      "n": 1,
+      "format_accuracy": 1.0,
+      "reasoning_completeness": 1.0,
+      "exact_accuracy": 1.0,
+      "partial_accuracy": 1.0
+    }
+  }
+}

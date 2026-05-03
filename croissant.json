@@ -1,0 +1,134 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataBiases": "cr:dataBiases",
+    "dataCollection": "cr:dataCollection",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isEnumeration": "cr:isEnumeration",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "personalSensitiveInformation": "cr:personalSensitiveInformation",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "wd": "https://www.wikidata.org/wiki/"
+  },
+  "alternateName": "",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "license": {
+    "@type": "sc:CreativeWork",
+    "name": "CC BY 4.0"
+  },
+  "distribution": [
+    {
+      "contentUrl": "https://www.kaggle.com/api/v1/datasets/download/mayakalyan/shard-002?datasetVersionNumber=1",
+      "contentSize": "635.229 KB",
+      "md5": "Hlc3UMbh46QnMWAWirvQxg==",
+      "encodingFormat": "application/zip",
+      "@id": "archive.zip",
+      "@type": "cr:FileObject",
+      "name": "archive.zip",
+      "description": "Archive containing all the contents of the shard_002 dataset"
+    }
+  ],
+  "version": 1,
+  "keywords": [
+    "reasoning",
+    "benchmark",
+    "language models",
+    "structured reasoning",
+    "evaluation"
+  ],
+  "isAccessibleForFree": true,
+  "includedInDataCatalog": {
+    "@type": "sc:DataCatalog",
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com"
+  },
+  "creator": {
+    "@type": "sc:Person",
+    "name": "mayakalyan",
+    "url": "/mayakalyan",
+    "image": "https://storage.googleapis.com/kaggle-avatars/thumbnails/743757-kg.jpg?t=2025-09-20-19-45-38"
+  },
+  "publisher": {
+    "@type": "sc:Organization",
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com/organizations/kaggle",
+    "image": "https://storage.googleapis.com/kaggle-organizations/4/thumbnail.png"
+  },
+  "thumbnailUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-36.png-743757/dataset-card.png",
+  "dateModified": "2025-12-14T03:44:43.597",
+  "datePublished": "2025-12-14T03:44:43.597",
+  "@type": "sc:Dataset",
+  "name": "ReasonBench-Structured",
+  "url": "https://www.kaggle.com/datasets/mayakalyan/shard-002/versions/1",
+  "description": "A benchmark dataset for evaluating structured plan-solve-check reasoning in language models across verifiable and non-verifiable tasks.",
+  "dataCollection": "Synthetic and derived reasoning samples generated through a generator-teacher-verifier pipeline and filtered for structured format compliance.",
+  "dataBiases": "The dataset may reflect biases from source LLMs and source benchmark datasets. It over-represents GSM8K-style mathematical reasoning relative to open-ended domains.",
+  "personalSensitiveInformation": "None intentionally included.",
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "name": "ReasoningSamples",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "prompt",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "name": "reasoning",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "name": "answer",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "name": "task_type",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "name": "domain",
+          "dataType": "sc:Text"
+        }
+      ]
+    }
+  ]
+}
