@@ -95,8 +95,8 @@
   "name": "ReasonBench-Structured",
   "url": "https://www.kaggle.com/datasets/mayakalyan/shard-002/versions/1",
   "description": "A benchmark dataset for evaluating structured plan-solve-check reasoning in language models across verifiable and non-verifiable tasks.",
-  "dataCollection": "Synthetic and derived reasoning samples generated through a generator-teacher-verifier pipeline and filtered for structured format compliance.",
-  "dataBiases": "The dataset may reflect biases from source LLMs and source benchmark datasets. It over-represents GSM8K-style mathematical reasoning relative to open-ended domains.",
+  "dataCollection":  "Questions were generated using an LLM-based prompt generation process. Answers and structured reasoning traces were produced through a generator-teacher-verifier pipeline and filtered for format compliance, reasoning quality, and correctness.",
+  "dataBiases": "The dataset may reflect biases from source LLMs and source benchmark datasets. The dataset intentionally includes a substantial GSM8K-derived mathematical reasoning component to support verifiable reasoning and reward-based training. As a result, the benchmark over-represents grade-school mathematical reasoning relative to some open-ended domains. Reported aggregate metrics should therefore be interpreted alongside category-level results.",
   "personalSensitiveInformation": "None intentionally included.",
   "recordSet": [
     {
